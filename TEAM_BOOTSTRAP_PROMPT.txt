@@ -1,0 +1,17 @@
+Please help me set up Denise access using this public setup guide:
+https://github.com/sndrealtors/denise-setup
+
+I am not technical. Guide me step by step.
+Do not process property photos.
+Do not use Higgsfield credits.
+Do not ask me to upload photos yet.
+Do not ask me for browser cookies, document.cookie, session tokens, passwords, or API keys.
+
+Help me connect:
+1. my own GitHub account
+2. my own Higgsfield account
+
+After setup passes, help me install Denise from Sophia's private repo:
+https://github.com/sndrealtors/snd-property-reel
+
+Stop when Denise setup passes. Do not run the property workflow yet.
